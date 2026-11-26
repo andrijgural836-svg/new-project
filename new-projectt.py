@@ -14,6 +14,10 @@ def sum_numbers(numbers):
         total = total + number
     return total
 
+def find_max(numbers):
+    """Знаходить найбільше число у списку"""
+    return max(numbers)
+
 numbers = []
 
 add_number(numbers, 5)
@@ -24,3 +28,4 @@ print("Числа у списку:")
 show_numbers(numbers)
 
 print("Сума:", sum_numbers(numbers))
+print("Найбільше:", find_max(numbers))
